@@ -389,3 +389,11 @@ el protocolo y el profesional tratante.
 Los pacientes que aparecen en las interfaces son ficticios.
 
 Código bajo Apache-2.0.
+
+---
+
+## Autoría
+
+Proyecto original de [Nicolás Llerena](https://github.com/nicolasllerenas):
+[nicolasllerenas/hackathon-insnb](https://github.com/nicolasllerenas/hackathon-insnb).
+Código bajo Apache-2.0 y documentación bajo CC BY 4.0.
